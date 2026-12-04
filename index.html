@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestão Email Scanner — Gifes Mangueiras</title>
+  <meta name="description" content="Gestão Email Scanner é uma ferramenta interna da Gifes Mangueiras para organizar notas, boletos e comprovantes das caixas de e-mail da própria loja.">
+  <meta name="robots" content="index,follow">
+  <style>
+:root {
+  --bg: #f4f1ea;
+  --paper: #fffcf6;
+  --ink: #1c1915;
+  --muted: #5c564c;
+  --line: #ddd6c8;
+  --accent: #0f5c4c;
+  --accent-soft: #e6f2ee;
+  --link: #0b4f42;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 400px at 10% -10%, #e6f2ee 0%, transparent 55%),
+    var(--bg);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  line-height: 1.65;
+  font-size: 1.05rem;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 28px 22px 64px; }
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+.brand { text-decoration: none; color: inherit; }
+.brand strong {
+  display: block;
+  font-size: 1.15rem;
+  letter-spacing: 0.01em;
+}
+.brand span {
+  display: block;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 0.78rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+nav { display: flex; gap: 16px; font-family: "Segoe UI", system-ui, sans-serif; font-size: 0.92rem; }
+nav a { color: var(--link); text-decoration: none; border-bottom: 1px solid transparent; }
+nav a:hover, nav a[aria-current="page"] { border-bottom-color: var(--accent); }
+h1 { font-size: 2.05rem; line-height: 1.2; margin: 36px 0 12px; letter-spacing: -0.02em; }
+h2 { font-size: 1.25rem; margin: 32px 0 10px; }
+p, li { color: var(--ink); }
+.lede { font-size: 1.18rem; color: var(--muted); margin: 0 0 28px; }
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px 24px;
+  margin: 20px 0;
+}
+.card h2 { margin-top: 0; }
+ul { padding-left: 1.2em; }
+a { color: var(--link); }
+.en {
+  margin-top: 48px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.lang {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+footer {
+  margin-top: 48px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 0.88rem;
+}
+footer a { color: inherit; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">
+        <strong>Gestão Email Scanner</strong>
+        <span>Gifes Mangueiras</span>
+      </a>
+      <nav>
+      <a href="index.html" aria-current="page">Início</a>
+      <a href="privacy.html">Privacidade</a>
+      <a href="terms.html">Termos</a>
+      </nav>
+    </header>
+    
+    <p class="lang">Português</p>
+    <h1>Uma ferramenta interna para a gestão da Gifes Mangueiras</h1>
+    <p class="lede">O Gestão Email Scanner lê, com permissão de apenas leitura, as caixas de e-mail comerciais do próprio Flavio Norenberg, para localizar notas fiscais, boletos e comprovantes de pagamento e organizá-los no servidor privado da loja.</p>
+    <div class="card">
+      <h2>O que é</h2>
+      <p>É um aplicativo interno, de uso exclusivo da loja Gifes Mangueiras. Não é um produto oferecido ao público, não tem anúncios e não vende nem compartilha dados com terceiros.</p>
+      <p>O acesso é feito via Google (Gmail) somente nas contas comerciais da própria loja. Os dados ficam no servidor privado do titular, para a gestão do próprio negócio.</p>
+    </div>
+    <div class="card">
+      <h2>Responsável</h2>
+      <p>Flavio Norenberg, titular da Gifes Mangueiras.<br>
+      E-mail de contato e suporte: <a href="mailto:flnorenberg@gmail.com">flnorenberg@gmail.com</a></p>
+    </div>
+    <div class="card">
+      <h2>Documentos</h2>
+      <ul>
+        <li><a href="privacy.html">Política de Privacidade</a></li>
+        <li><a href="terms.html">Termos de Serviço</a></li>
+      </ul>
+    </div>
+
+    <section class="en" lang="en">
+      
+      <p class="lang">English</p>
+      <h1>An internal tool for Gifes Mangueiras</h1>
+      <p class="lede">Gestão Email Scanner uses read-only access to Flavio Norenberg’s own business mailboxes to find invoices, boletos (Brazilian payment slips) and payment receipts, and to store them in the store’s private server.</p>
+      <div class="card">
+        <h2>What it is</h2>
+        <p>This is a private internal application used only by the store Gifes Mangueiras. It is not a public product, it has no ads, and it does not sell or share data with third parties.</p>
+        <p>Access is granted through Google (Gmail) only for the owner’s own business accounts. Data stays on the owner’s private server, for his own business management.</p>
+      </div>
+      <div class="card">
+        <h2>Operator</h2>
+        <p>Flavio Norenberg, owner of Gifes Mangueiras.<br>
+        Contact and support: <a href="mailto:flnorenberg@gmail.com">flnorenberg@gmail.com</a></p>
+      </div>
+      <div class="card">
+        <h2>Documents</h2>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+        </ul>
+      </div>
+
+    </section>
+    <footer>
+      <p>Flavio Norenberg · Gifes Mangueiras<br>
+      Contato: <a href="mailto:flnorenberg@gmail.com">flnorenberg@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>

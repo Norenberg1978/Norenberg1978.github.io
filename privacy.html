@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — Gestão Email Scanner</title>
+  <meta name="description" content="Gestão Email Scanner é uma ferramenta interna da Gifes Mangueiras para organizar notas, boletos e comprovantes das caixas de e-mail da própria loja.">
+  <meta name="robots" content="index,follow">
+  <style>
+:root {
+  --bg: #f4f1ea;
+  --paper: #fffcf6;
+  --ink: #1c1915;
+  --muted: #5c564c;
+  --line: #ddd6c8;
+  --accent: #0f5c4c;
+  --accent-soft: #e6f2ee;
+  --link: #0b4f42;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 400px at 10% -10%, #e6f2ee 0%, transparent 55%),
+    var(--bg);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  line-height: 1.65;
+  font-size: 1.05rem;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 28px 22px 64px; }
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+.brand { text-decoration: none; color: inherit; }
+.brand strong {
+  display: block;
+  font-size: 1.15rem;
+  letter-spacing: 0.01em;
+}
+.brand span {
+  display: block;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 0.78rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+nav { display: flex; gap: 16px; font-family: "Segoe UI", system-ui, sans-serif; font-size: 0.92rem; }
+nav a { color: var(--link); text-decoration: none; border-bottom: 1px solid transparent; }
+nav a:hover, nav a[aria-current="page"] { border-bottom-color: var(--accent); }
+h1 { font-size: 2.05rem; line-height: 1.2; margin: 36px 0 12px; letter-spacing: -0.02em; }
+h2 { font-size: 1.25rem; margin: 32px 0 10px; }
+p, li { color: var(--ink); }
+.lede { font-size: 1.18rem; color: var(--muted); margin: 0 0 28px; }
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px 24px;
+  margin: 20px 0;
+}
+.card h2 { margin-top: 0; }
+ul { padding-left: 1.2em; }
+a { color: var(--link); }
+.en {
+  margin-top: 48px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.lang {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+footer {
+  margin-top: 48px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 0.88rem;
+}
+footer a { color: inherit; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">
+        <strong>Gestão Email Scanner</strong>
+        <span>Gifes Mangueiras</span>
+      </a>
+      <nav>
+      <a href="index.html">Início</a>
+      <a href="privacy.html" aria-current="page">Privacidade</a>
+      <a href="terms.html">Termos</a>
+      </nav>
+    </header>
+    
+    <p class="lang">Português</p>
+    <h1>Política de Privacidade</h1>
+    <p class="lede">Esta política descreve como o Gestão Email Scanner trata dados obtidos por meio das APIs do Google, em especial o Gmail, de acordo com a Google API Services User Data Policy, inclusive os requisitos de Limited Use.</p>
+
+    <h2>1. Quem somos</h2>
+    <p>O aplicativo Gestão Email Scanner é operado por Flavio Norenberg, da loja Gifes Mangueiras. Contato: <a href="mailto:flnorenberg@gmail.com">flnorenberg@gmail.com</a>.</p>
+
+    <h2>2. Qual é a finalidade do aplicativo</h2>
+    <p>É uma ferramenta interna e privada. Ela identifica, nas caixas de e-mail comerciais do próprio titular, mensagens que contenham notas fiscais, boletos e comprovantes de pagamento, e registra essas informações no banco de dados do servidor privado dele, para a gestão do próprio negócio.</p>
+
+    <h2>3. Quais dados são acessados</h2>
+    <p>O aplicativo solicita acesso somente de leitura (read-only) ao Gmail das contas comerciais da Gifes utilizadas pelo próprio Flavio. Não pedimos permissão para enviar, apagar ou alterar e-mails em seu nome.</p>
+    <p>Os dados lidos limitam-se ao necessário para encontrar e organizar documentos fiscais e de pagamento: remetente, destinatário, data, assunto e o conteúdo relevante da mensagem e de anexos, quando houver nota, boleto ou comprovante.</p>
+
+    <h2>4. Como os dados são usados</h2>
+    <p>Os dados são usados exclusivamente para a gestão empresarial do titular: localizar documentos, vinculá-los e mantê-los no servidor privado da loja. O uso é restrito a essa finalidade.</p>
+
+    <h2>5. O que não fazemos</h2>
+    <ul>
+      <li>Não vendemos dados.</li>
+      <li>Não compartilhamos dados com terceiros.</li>
+      <li>Não exibimos anúncios e não usamos os dados para publicidade, inclusive publicidade personalizada.</li>
+      <li>Não usamos os dados do Gmail para treinar modelos de inteligência artificial de uso geral nem para qualquer finalidade não relacionada à gestão do próprio negócio do titular.</li>
+      <li>Não transferimos os dados a outras pessoas ou empresas, salvo se a lei exigir.</li>
+    </ul>
+
+    <h2>6. Política de Uso Limitado do Google</h2>
+    <p>O Gestão Email Scanner cumpre a <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, inclusive os requisitos de Limited Use. Os dados de usuário obtidos das APIs do Google são usados apenas para fornecer e melhorar as funcionalidades visíveis ao usuário descritas nesta página, e não para outros fins.</p>
+
+    <h2>7. Onde os dados são armazenados</h2>
+    <p>As informações extraídas ficam no servidor privado do titular, em um banco de dados usado somente para a gestão da Gifes Mangueiras. O acesso a esse servidor é restrito ao operador do aplicativo.</p>
+
+    <h2>8. Como revogar o acesso</h2>
+    <p>O acesso do aplicativo à conta Google pode ser revogado a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Depois da revogação, o aplicativo deixa de ler essa caixa de e-mail.</p>
+
+    <h2>9. Exclusão de dados</h2>
+    <p>Para pedir a exclusão dos dados tratados por este aplicativo, envie um e-mail para <a href="mailto:flnorenberg@gmail.com">flnorenberg@gmail.com</a>. O pedido será atendido, salvo quando a retenção for exigida por obrigação legal.</p>
+
+    <h2>10. Alterações</h2>
+    <p>Se esta política mudar, a versão atualizada será publicada nesta página, com a data de atualização abaixo.</p>
+    <p>Última atualização: 4 de dezembro de 2026.</p>
+
+    <section class="en" lang="en">
+      
+      <p class="lang">English</p>
+      <h1>Privacy Policy</h1>
+      <p class="lede">This policy explains how Gestão Email Scanner handles data obtained through Google APIs, especially Gmail, in compliance with the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+      <h2>1. Who we are</h2>
+      <p>Gestão Email Scanner is operated by Flavio Norenberg, of the store Gifes Mangueiras. Contact: <a href="mailto:flnorenberg@gmail.com">flnorenberg@gmail.com</a>.</p>
+
+      <h2>2. Purpose of the application</h2>
+      <p>This is a private internal tool. It identifies, in the operator’s own business mailboxes, messages that contain invoices, boletos (Brazilian payment slips) and payment receipts, and stores that information in his own private server’s database for his own business management.</p>
+
+      <h2>3. Data that is accessed</h2>
+      <p>The application requests read-only Gmail access to the Gifes business accounts used by Flavio himself. We do not request permission to send, delete or modify email on your behalf.</p>
+      <p>The data read is limited to what is needed to find and organize tax and payment documents: sender, recipient, date, subject, and the relevant message body and attachments when an invoice, boleto or receipt is present.</p>
+
+      <h2>4. How the data is used</h2>
+      <p>The data is used solely for the owner’s business management: finding documents, linking them and keeping them on the store’s private server. Use is limited to that purpose.</p>
+
+      <h2>5. What we do not do</h2>
+      <ul>
+        <li>We do not sell data.</li>
+        <li>We do not share data with third parties.</li>
+        <li>There are no ads, and we do not use the data for advertising, including personalized advertising.</li>
+        <li>We do not use Gmail data to train general-purpose artificial intelligence models, or for any purpose unrelated to the owner’s own business management.</li>
+        <li>We do not transfer the data to other people or companies, except when required by law.</li>
+      </ul>
+
+      <h2>6. Google Limited Use</h2>
+      <p>Gestão Email Scanner complies with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. User data obtained from Google APIs is used only to provide and improve the user-facing features described on this page, and not for other purposes.</p>
+
+      <h2>7. Where data is stored</h2>
+      <p>Extracted information is kept on the owner’s private server, in a database used only for the management of Gifes Mangueiras. Access to that server is restricted to the application operator.</p>
+
+      <h2>8. How to revoke access</h2>
+      <p>You can revoke the application’s access to a Google account at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. After revocation, the application will no longer read that mailbox.</p>
+
+      <h2>9. Data deletion</h2>
+      <p>To request deletion of data processed by this application, email <a href="mailto:flnorenberg@gmail.com">flnorenberg@gmail.com</a>. The request will be honored, except where retention is required by a legal obligation.</p>
+
+      <h2>10. Changes</h2>
+      <p>If this policy changes, the updated version will be published on this page, with the revision date below.</p>
+      <p>Last updated: December 4, 2026.</p>
+
+    </section>
+    <footer>
+      <p>Flavio Norenberg · Gifes Mangueiras<br>
+      Contato: <a href="mailto:flnorenberg@gmail.com">flnorenberg@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>

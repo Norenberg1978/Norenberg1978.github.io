@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Termos de Serviço — Gestão Email Scanner</title>
+  <meta name="description" content="Gestão Email Scanner é uma ferramenta interna da Gifes Mangueiras para organizar notas, boletos e comprovantes das caixas de e-mail da própria loja.">
+  <meta name="robots" content="index,follow">
+  <style>
+:root {
+  --bg: #f4f1ea;
+  --paper: #fffcf6;
+  --ink: #1c1915;
+  --muted: #5c564c;
+  --line: #ddd6c8;
+  --accent: #0f5c4c;
+  --accent-soft: #e6f2ee;
+  --link: #0b4f42;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 400px at 10% -10%, #e6f2ee 0%, transparent 55%),
+    var(--bg);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  line-height: 1.65;
+  font-size: 1.05rem;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 28px 22px 64px; }
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+.brand { text-decoration: none; color: inherit; }
+.brand strong {
+  display: block;
+  font-size: 1.15rem;
+  letter-spacing: 0.01em;
+}
+.brand span {
+  display: block;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 0.78rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+nav { display: flex; gap: 16px; font-family: "Segoe UI", system-ui, sans-serif; font-size: 0.92rem; }
+nav a { color: var(--link); text-decoration: none; border-bottom: 1px solid transparent; }
+nav a:hover, nav a[aria-current="page"] { border-bottom-color: var(--accent); }
+h1 { font-size: 2.05rem; line-height: 1.2; margin: 36px 0 12px; letter-spacing: -0.02em; }
+h2 { font-size: 1.25rem; margin: 32px 0 10px; }
+p, li { color: var(--ink); }
+.lede { font-size: 1.18rem; color: var(--muted); margin: 0 0 28px; }
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 22px 24px;
+  margin: 20px 0;
+}
+.card h2 { margin-top: 0; }
+ul { padding-left: 1.2em; }
+a { color: var(--link); }
+.en {
+  margin-top: 48px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.lang {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 8px;
+}
+footer {
+  margin-top: 48px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 0.88rem;
+}
+footer a { color: inherit; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">
+        <strong>Gestão Email Scanner</strong>
+        <span>Gifes Mangueiras</span>
+      </a>
+      <nav>
+      <a href="index.html">Início</a>
+      <a href="privacy.html">Privacidade</a>
+      <a href="terms.html" aria-current="page">Termos</a>
+      </nav>
+    </header>
+    
+    <p class="lang">Português</p>
+    <h1>Termos de Serviço</h1>
+    <p class="lede">Estes termos regem o uso do Gestão Email Scanner, uma ferramenta interna operada por Flavio Norenberg para a loja Gifes Mangueiras.</p>
+
+    <h2>1. O serviço</h2>
+    <p>O Gestão Email Scanner é um aplicativo interno e privado. Ele lê, com acesso somente de leitura, as caixas de e-mail comerciais do próprio titular, para localizar notas fiscais, boletos e comprovantes de pagamento e registrá-los no servidor privado da loja.</p>
+    <p>Não é um serviço oferecido ao público em geral. O uso destina-se exclusivamente ao operador e às contas comerciais da Gifes Mangueiras autorizadas por ele.</p>
+
+    <h2>2. Contas e autorização</h2>
+    <p>O acesso ao Gmail depende de autorização expressa na conta Google correspondente. Essa autorização pode ser revogada a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+    <h2>3. Uso aceitável</h2>
+    <p>O aplicativo deve ser usado apenas para a gestão do próprio negócio do titular. É proibido usar o serviço para acessar contas de terceiros sem autorização, vender o acesso, ou tratar os dados de forma incompatível com a <a href="privacy.html">Política de Privacidade</a> e com a Google API Services User Data Policy.</p>
+
+    <h2>4. Privacidade</h2>
+    <p>O tratamento de dados está descrito na <a href="privacy.html">Política de Privacidade</a>. O aplicativo cumpre a Google API Services User Data Policy, inclusive os requisitos de Limited Use.</p>
+
+    <h2>5. Disponibilidade</h2>
+    <p>O serviço é disponibilizado “como está”, para uso interno. Não há garantia de funcionamento ininterrupto ou livre de erros. Falhas de autorização, de rede ou de provedores de e-mail podem interromper a leitura das caixas.</p>
+
+    <h2>6. Contato</h2>
+    <p>Dúvidas sobre estes termos, pedidos de suporte ou de exclusão de dados devem ser enviados a <a href="mailto:flnorenberg@gmail.com">flnorenberg@gmail.com</a>.</p>
+    <p>Última atualização: 4 de dezembro de 2026.</p>
+
+    <section class="en" lang="en">
+      
+      <p class="lang">English</p>
+      <h1>Terms of Service</h1>
+      <p class="lede">These terms govern the use of Gestão Email Scanner, an internal tool operated by Flavio Norenberg for the store Gifes Mangueiras.</p>
+
+      <h2>1. The service</h2>
+      <p>Gestão Email Scanner is a private internal application. It reads, with read-only access, the operator’s own business mailboxes to find invoices, boletos (Brazilian payment slips) and payment receipts, and to record them on the store’s private server.</p>
+      <p>It is not a service offered to the general public. Use is limited to the operator and to the Gifes Mangueiras business accounts he authorizes.</p>
+
+      <h2>2. Accounts and authorization</h2>
+      <p>Gmail access depends on explicit authorization in the corresponding Google account. That authorization may be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+      <h2>3. Acceptable use</h2>
+      <p>The application may be used only for the owner’s own business management. It is not permitted to use the service to access third-party accounts without authorization, to sell access, or to process data in a way that is inconsistent with the <a href="privacy.html">Privacy Policy</a> and the Google API Services User Data Policy.</p>
+
+      <h2>4. Privacy</h2>
+      <p>Data handling is described in the <a href="privacy.html">Privacy Policy</a>. The application complies with the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+      <h2>5. Availability</h2>
+      <p>The service is provided “as is” for internal use. There is no warranty of uninterrupted or error-free operation. Authorization, network or email-provider failures may interrupt mailbox reading.</p>
+
+      <h2>6. Contact</h2>
+      <p>Questions about these terms, support requests or data-deletion requests should be sent to <a href="mailto:flnorenberg@gmail.com">flnorenberg@gmail.com</a>.</p>
+      <p>Last updated: December 4, 2026.</p>
+
+    </section>
+    <footer>
+      <p>Flavio Norenberg · Gifes Mangueiras<br>
+      Contato: <a href="mailto:flnorenberg@gmail.com">flnorenberg@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
