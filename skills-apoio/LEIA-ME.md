@@ -1,7 +1,7 @@
-# Skills públicas de apoio emocional (versão para revisão)
+# Skills públicas de apoio emocional
 
-Duas skills em português do Brasil, preparadas para uma possível publicação futura. **Nada
-foi publicado.** Esta pasta é uma cópia limpa para revisão.
+Duas skills em português do Brasil, publicadas como apoio. Esta pasta é uma cópia limpa,
+sem dados pessoais.
 
 ## Aviso (consta no início de cada SKILL.md)
 
@@ -53,7 +53,7 @@ Copie a pasta da skill para o local de skills do seu programa. Preencha
 pessoas de confiança da sua cidade. Mantenha o aviso do início visível. As skills usam memória
 ou notas só quando o ambiente permitir e só a pedido da pessoa.
 
-## Antes de publicar
+## Recomendação
 
-Revise o texto com um profissional de saúde mental, se possível, e confirme os números de
-emergência no momento da publicação.
+Se possível, revise o texto com um profissional de saúde mental, e confirme os números de
+emergência.
